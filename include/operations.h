@@ -39,4 +39,6 @@ int multiplication(int a, int b);
  */
 float division(int a, int b);
 
+int puissance(int base, int exposant);
+
 #endif /* OPERATIONS_H */
