@@ -1,3 +1,7 @@
+# nom_project_c
+Projet C - TP GitHub (version B : calculatrice améliorée par le partenaire).
+Version B du projet.
+Issue #1 : Amelioration de la calculatrice.
 # Calculatrice en C
 
 Projet réalisé dans le cadre d'un TP GitHub. Il regroupe des opérations mathématiques de base dans un programme écrit en langage C.
